@@ -23,6 +23,14 @@ If Developer Options is hidden on a Fire TV, go to Settings > My Fire TV > About
 - Sign in to Jio, or turn on a playlist in Settings > Channel sources.
 - The TV needs internet, and its date and time must be correct. Automatic time is fine.
 
+## TV approval
+
+New TVs need owner approval on the Home TV server before server channels or Jio TV unlock:
+
+1. Check your 4-character approval code in **Settings > Channel sources > Home TV server** (`Waiting for approval - code <code>`), or try playing a server channel to show the message and QR code on screen.
+2. Scan the QR code with your phone (or open the `t.me/...` Telegram link shown in the message) and send your code to the admin.
+3. Once approved, channels load automatically within 30 seconds (or press **OK** on **Settings > Channel sources > Home TV server** to check right away).
+
 ## Updates
 
 The app checks this page for new versions. When one is out, it offers the update inside the app. You can also install a newer `.apk` over the old one by following the steps above. Your settings are kept.
